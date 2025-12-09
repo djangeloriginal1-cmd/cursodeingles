@@ -1,0 +1,2131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Inglés A1 - Verbo To Be</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 1.2em;
+        }
+
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            overflow-x: auto;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 0.95em;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .nav-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .nav-btn.active {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            box-shadow: 0 5px 15px rgba(245, 87, 108, 0.4);
+        }
+
+        .content {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            display: none;
+            animation: fadeIn 0.5s ease;
+        }
+
+        .content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        p, li {
+            line-height: 1.8;
+            margin-bottom: 15px;
+            font-size: 1.1em;
+        }
+
+        ul {
+            margin-left: 30px;
+            margin-bottom: 20px;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            margin: 30px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            font-size: 1.1em;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .example-box {
+            background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #667eea;
+        }
+
+        .example-box p {
+            margin: 5px 0;
+            font-style: italic;
+        }
+
+        .activity-box {
+            background: #fff4e6;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #f5576c;
+        }
+
+        .exercise {
+            margin: 20px 0;
+        }
+
+        .exercise p {
+            margin: 15px 0;
+            font-size: 1.1em;
+        }
+
+        .exercise-input {
+            width: 80px;
+            padding: 8px;
+            border: 2px solid #667eea;
+            border-radius: 5px;
+            font-size: 1em;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .exercise-input:focus {
+            outline: none;
+            border-color: #764ba2;
+            box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .exercise-input.correct {
+            border-color: #4caf50;
+            background-color: #e8f5e9;
+        }
+
+        .exercise-input.incorrect {
+            border-color: #f44336;
+            background-color: #ffebee;
+        }
+
+        .phrase-input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #667eea;
+            border-radius: 8px;
+            font-size: 1em;
+            margin: 10px 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            resize: vertical;
+            min-height: 50px;
+            transition: all 0.3s ease;
+        }
+
+        .phrase-input:focus {
+            outline: none;
+            border-color: #764ba2;
+            box-shadow: 0 0 10px rgba(102, 126, 234, 0.3);
+        }
+
+        .check-btn {
+            background: linear-gradient(135deg, #4caf50 0%, #45a049 100%);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1.1em;
+            margin-top: 15px;
+            transition: all 0.3s ease;
+            font-weight: bold;
+        }
+
+        .check-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(76, 175, 80, 0.4);
+        }
+
+        .result-message {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: bold;
+            display: none;
+        }
+
+        .result-message.success {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            border-left: 5px solid #4caf50;
+            display: block;
+        }
+
+        .result-message.partial {
+            background-color: #fff3e0;
+            color: #e65100;
+            border-left: 5px solid #ff9800;
+            display: block;
+        }
+
+        .result-message.info {
+            background-color: #e3f2fd;
+            color: #1565c0;
+            border-left: 5px solid #2196f3;
+            display: block;
+        }
+
+        .exam-intro {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .exam-info-box {
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 5px solid #2196f3;
+        }
+
+        .exam-info-box ul {
+            margin-top: 15px;
+        }
+
+        .exam-tips {
+            background: #fff3e0;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 5px solid #ff9800;
+        }
+
+        .download-section {
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+            border: 3px solid #9c27b0;
+        }
+
+        .download-btn {
+            background: linear-gradient(135deg, #9c27b0 0%, #7b1fa2 100%);
+            color: white;
+            border: none;
+            padding: 18px 40px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1.3em;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(156, 39, 176, 0.3);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(156, 39, 176, 0.5);
+            background: linear-gradient(135deg, #7b1fa2 0%, #6a1b9a 100%);
+        }
+
+        .download-icon {
+            font-size: 1.4em;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-5px); }
+        }
+
+        .exam-note {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        .success-box {
+            background: linear-gradient(135deg, #c8e6c9 0%, #a5d6a7 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin: 30px 0;
+            text-align: center;
+            border-left: 5px solid #4caf50;
+        }
+
+        .success-box h3 {
+            color: #2e7d32;
+            margin-bottom: 15px;
+        }
+
+        .success-box p {
+            color: #1b5e20;
+            font-size: 1.1em;
+        }
+
+        /* Chatbot flotante */
+        .chatbot-button {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            z-index: 1000;
+            transition: all 0.3s ease;
+            animation: pulse 2s infinite;
+        }
+
+        .chatbot-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(102, 126, 234, 0.6);
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+            }
+            50% {
+                box-shadow: 0 5px 30px rgba(102, 126, 234, 0.7);
+            }
+        }
+
+        .chatbot-window {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            width: 380px;
+            height: 550px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+            display: none;
+            flex-direction: column;
+            z-index: 1000;
+            overflow: hidden;
+            animation: slideUp 0.3s ease;
+        }
+
+        .chatbot-window.active {
+            display: flex;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .chatbot-header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chatbot-header h3 {
+            margin: 0;
+            font-size: 1.2em;
+            color: white;
+        }
+
+        .chatbot-close {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .chatbot-close:hover {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        .chatbot-messages {
+            flex: 1;
+            padding: 20px;
+            overflow-y: auto;
+            background: #f5f5f5;
+        }
+
+        .message {
+            margin-bottom: 15px;
+            display: flex;
+            gap: 10px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .message.user {
+            flex-direction: row-reverse;
+        }
+
+        .message-content {
+            max-width: 70%;
+            padding: 12px 16px;
+            border-radius: 15px;
+            line-height: 1.5;
+        }
+
+        .message.bot .message-content {
+            background: white;
+            color: #333;
+            border-bottom-left-radius: 5px;
+        }
+
+        .message.user .message-content {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-bottom-right-radius: 5px;
+        }
+
+        .message-avatar {
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            flex-shrink: 0;
+        }
+
+        .message.bot .message-avatar {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .message.user .message-avatar {
+            background: #e0e0e0;
+        }
+
+        .chatbot-input-area {
+            padding: 15px;
+            background: white;
+            border-top: 1px solid #e0e0e0;
+            display: flex;
+            gap: 10px;
+        }
+
+        .chatbot-input {
+            flex: 1;
+            padding: 12px;
+            border: 2px solid #667eea;
+            border-radius: 25px;
+            font-size: 0.95em;
+            outline: none;
+        }
+
+        .chatbot-send {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .chatbot-send:hover {
+            transform: scale(1.05);
+        }
+
+        .chatbot-send:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        .typing-indicator {
+            display: flex;
+            gap: 5px;
+            padding: 10px;
+        }
+
+        .typing-dot {
+            width: 8px;
+            height: 8px;
+            background: #999;
+            border-radius: 50%;
+            animation: typing 1.4s infinite;
+        }
+
+        .typing-dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+
+        .typing-dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+
+        @keyframes typing {
+            0%, 60%, 100% {
+                transform: translateY(0);
+            }
+            30% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .chatbot-window {
+                width: calc(100% - 20px);
+                height: calc(100vh - 120px);
+                right: 10px;
+                bottom: 80px;
+            }
+
+            .chatbot-button {
+                bottom: 20px;
+                right: 20px;
+            }
+        }
+
+        .structure {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 1.2em;
+            text-align: center;
+            margin: 20px 0;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+
+            h2 {
+                font-size: 1.5em;
+            }
+
+            .nav-btn {
+                font-size: 0.85em;
+                padding: 10px 15px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            table {
+                font-size: 0.9em;
+            }
+
+            th, td {
+                padding: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 10px;
+            }
+
+            h1 {
+                font-size: 1.5em;
+            }
+
+            .nav-buttons {
+                flex-direction: column;
+            }
+
+            .nav-btn {
+                width: 100%;
+            }
+        }
+    </style>
+
+<!-- INTEGRATED: estilos mejorados para el ejercicio de relacionar columnas -->
+<style>
+.matching-columns { position: relative; display:flex; gap:30px; align-items:flex-start; padding:10px 0; }
+.matching-columns .column-a, .matching-columns .column-b { flex:1; z-index:2; }
+.matching-columns canvas { position:absolute; top:0; left:0; width:100%; height:100%; z-index:1; pointer-events:none; }
+.matching-item { background: #ffffff; padding:10px 12px; border-radius:8px; margin:10px 0; cursor:pointer; border:2px solid transparent; transition: transform .15s ease, background .15s ease, border-color .15s ease; user-select:none; }
+.matching-item:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(0,0,0,0.06); }
+.matching-item.selected { background:#dfe4ff; border-color:#667eea; transform:scale(1.02); }
+.matching-item.matched { background:#c8e6c9 !important; border-left:5px solid #2e7d32 !important; color:#1b5e20; }
+.matching-item.wrong { animation: flashWrong .8s ease; border-color:#f44336; }
+@keyframes flashWrong { 0%{background:#fff}50%{background:#ffecec}100%{background:#fff} }
+
+.match-counter { margin-bottom:10px; font-weight:600; color:#333; }
+
+.shake { animation: shakeAnimation .35s ease; }
+@keyframes shakeAnimation { 0%{transform:translateX(0);}25%{transform:translateX(-6px);}50%{transform:translateX(6px);}75%{transform:translateX(-4px);}100%{transform:translateX(0);} }
+
+.matching-controls { margin-top:15px; display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+
+@media (max-width: 720px) {
+    .matching-columns { flex-direction:column; }
+    .matching-columns canvas { height: 400px; }
+}
+</style>
+<!-- FIN INTEGRATED CSS -->
+
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Curso de Inglés A1</h1>
+            <p class="subtitle">Verbo To Be - Nivel Básico</p>
+        </header>
+
+        <nav>
+            <div class="nav-buttons">
+                <button class="nav-btn active" onclick="showPage('intro')">1. Introducción</button>
+                <button class="nav-btn" onclick="showPage('formas')">2. Formas del Verbo</button>
+                <button class="nav-btn" onclick="showPage('afirmativa')">2.1. Forma Afirmativa</button>
+                <button class="nav-btn" onclick="showPage('negativa')">2.2. Forma Negativa</button>
+                <button class="nav-btn" onclick="showPage('interrogativa')">2.3. Forma Interrogativa</button>
+                <button class="nav-btn" onclick="showPage('examen')">2.4. Examen Final</button>
+            </div>
+        </nav>
+
+        <!-- Página 1: Introducción -->
+        <div id="intro" class="content active">
+            <h2>1. Introducción al Verbo To Be</h2>
+            
+            <h3>📖 ¿Qué significa "to be"?</h3>
+            <p><strong>To be</strong> significa <strong>"ser"</strong> o <strong>"estar"</strong> en español. Es el verbo más fundamental del idioma inglés.</p>
+            
+            <h3>⭐ ¿Por qué es el verbo más importante en inglés?</h3>
+            <ul>
+                <li>Se usa para identificar personas y cosas</li>
+                <li>Describe estados y características</li>
+                <li>Indica ubicaciones y profesiones</li>
+                <li>Es la base para formar otros tiempos verbales</li>
+            </ul>
+
+            <h3>💡 ¿Cuándo se usa en contexto real?</h3>
+            <div class="example-box">
+                <p><strong>Para identificar:</strong> I am María (Yo soy María)</p>
+                <p><strong>Para describir:</strong> He is tall (Él es alto)</p>
+                <p><strong>Para ubicación:</strong> They are at home (Ellos están en casa)</p>
+                <p><strong>Para profesión:</strong> She is a teacher (Ella es profesora)</p>
+            </div>
+
+            <h3>🎥 Video explicativo</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/8iLPYo9p3I0?si=v8VXzDj7oF3yDTf0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <div class="activity-box">
+                <h3>📝 Producto de aprendizaje</h3>
+                <p>Al finalizar esta lección, podrás <strong>reconocer los usos del verbo "to be" en frases simples</strong> y comprender cuándo aplicarlo en diferentes contextos.</p>
+            </div>
+        </div>
+
+        <!-- Página 2: Formas del Verbo -->
+        <div id="formas" class="content">
+            <h2>2. Formas del Verbo To Be</h2>
+            
+            <h3>📋 Tabla de conjugación</h3>
+            <p>El verbo "to be" cambia según el pronombre que lo acompaña:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Pronombre</th>
+                        <th>Forma del verbo</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>I</strong> (Yo)</td>
+                        <td><strong>am</strong></td>
+                        <td>I am happy</td>
+                    </tr>
+                    <tr>
+                        <td><strong>You</strong> (Tú/Usted/Ustedes)</td>
+                        <td><strong>are</strong></td>
+                        <td>You are smart</td>
+                    </tr>
+                    <tr>
+                        <td><strong>He</strong> (Él)</td>
+                        <td><strong>is</strong></td>
+                        <td>He is a doctor</td>
+                    </tr>
+                    <tr>
+                        <td><strong>She</strong> (Ella)</td>
+                        <td><strong>is</strong></td>
+                        <td>She is beautiful</td>
+                    </tr>
+                    <tr>
+                        <td><strong>It</strong> (Eso/Ello)</td>
+                        <td><strong>is</strong></td>
+                        <td>It is a cat</td>
+                    </tr>
+                    <tr>
+                        <td><strong>We</strong> (Nosotros)</td>
+                        <td><strong>are</strong></td>
+                        <td>We are students</td>
+                    </tr>
+                    <tr>
+                        <td><strong>They</strong> (Ellos/Ellas)</td>
+                        <td><strong>are</strong></td>
+                        <td>They are friends</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>🎥 Video explicativo</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/_aMX5qI6kmI?si=tBL1wsk5qlTXww-6" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <div class="activity-box">
+                <h3>✏️ Actividades sugeridas</h3>
+                <ul>
+                    <li>Repetición guiada con videos o audios</li>
+                    <li>Ejercicios para relacionar pronombre-verbo</li>
+                    <li>Práctica de pronunciación</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Página 2.1: Forma Afirmativa -->
+        <div id="afirmativa" class="content">
+            <h2>2.1. Forma Afirmativa</h2>
+            
+            <h3>📐 Estructura</h3>
+            <div class="structure">
+                Sujeto + to be + complemento
+            </div>
+
+            <h3>💬 Ejemplos básicos</h3>
+            <div class="example-box">
+                <p>✅ <strong>I am a student.</strong> (Yo soy un estudiante/Yo soy una estudiante)</p>
+                <p>✅ <strong>She is my friend.</strong> (Ella es mi amiga)</p>
+                <p>✅ <strong>They are happy.</strong> (Ellos están felices)</p>
+                <p>✅ <strong>We are in the classroom.</strong> (Nosotros estamos en el salón)</p>
+                <p>✅ <strong>He is a teacher.</strong> (Él es un profesor)</p>
+                <p>✅ <strong>It is a beautiful day.</strong> (Es un día hermoso)</p>
+            </div>
+
+            <h3>🎥 Video explicativo</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/MvwPeWNp7fo?si=68hE6Y7Rbcf1XfKq" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <div class="activity-box">
+                <h3>✏️ Actividad 1: Ejercicios de completar</h3>
+                <p>Rellena los espacios con la forma correcta del verbo "to be" (am, is, are):</p>
+                
+                <div class="exercise">
+                    <p>1. I <input type="text" id="ex1" class="exercise-input"> a student.</p>
+                    <p>2. She <input type="text" id="ex2" class="exercise-input"> my best friend.</p>
+                    <p>3. They <input type="text" id="ex3" class="exercise-input"> from Spain.</p>
+                    <p>4. We <input type="text" id="ex4" class="exercise-input"> very happy.</p>
+                    <p>5. He <input type="text" id="ex5" class="exercise-input"> a doctor.</p>
+                    <p>6. You <input type="text" id="ex6" class="exercise-input"> my teacher.</p>
+                    <p>7. It <input type="text" id="ex7" class="exercise-input"> a beautiful cat.</p>
+                    <p>8. Maria and I <input type="text" id="ex8" class="exercise-input"> in the classroom.</p>
+                </div>
+                
+                <button class="check-btn" onclick="checkExercises()">✓ Verificar respuestas</button>
+                <div id="exerciseResult" class="result-message"></div>
+            </div>
+
+            <div class="activity-box" style="margin-top: 30px;">
+                <h3>✏️ Actividad 2: "Presentándome"</h3>
+                <p>Escribe 5 frases sobre ti mismo usando "to be":</p>
+                
+                <div class="presentation-activity">
+                    <textarea id="phrase1" class="phrase-input" placeholder="Ejemplo: I am a student."></textarea>
+                    <textarea id="phrase2" class="phrase-input" placeholder="Ejemplo: I am from Mexico."></textarea>
+                    <textarea id="phrase3" class="phrase-input" placeholder="Ejemplo: I am happy today."></textarea>
+                    <textarea id="phrase4" class="phrase-input" placeholder="Ejemplo: I am 25 years old."></textarea>
+                    <textarea id="phrase5" class="phrase-input" placeholder="Ejemplo: I am interested in learning English."></textarea>
+                </div>
+                
+                <button class="check-btn" onclick="savePresentation()">💾 Guardar mi presentación</button>
+                <div id="presentationResult" class="result-message"></div>
+            </div>
+        </div>
+
+        <!-- Página 2.2: Forma Negativa -->
+        <div id="negativa" class="content">
+            <h2>2.2. Forma Negativa</h2>
+            
+            <h3>📐 Estructura</h3>
+            <div class="structure">
+                Sujeto + to be + not + complemento
+            </div>
+
+            <h3>✂️ Formas contraídas</h3>
+            <p>En inglés informal, es común usar contracciones:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Forma completa</th>
+                        <th>Contracción</th>
+                        <th>Ejemplo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>is not</td>
+                        <td><strong>isn't</strong></td>
+                        <td>He isn't tall</td>
+                    </tr>
+                    <tr>
+                        <td>are not</td>
+                        <td><strong>aren't</strong></td>
+                        <td>They aren't here</td>
+                    </tr>
+                    <tr>
+                        <td>I am not</td>
+                        <td><strong>I'm not</strong></td>
+                        <td>I'm not tired</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>💬 Ejemplos</h3>
+            <div class="example-box">
+                <p>❌ <strong>I am not a teacher.</strong> (Yo no soy profesor/profesora)</p>
+                <p>❌ <strong>She is not my sister.</strong> / <strong>She isn't my sister.</strong> (Ella no es mi hermana)</p>
+                <p>❌ <strong>They are not happy.</strong> / <strong>They aren't happy.</strong> (Ellos no están felices)</p>
+                <p>❌ <strong>We are not at home.</strong> / <strong>We aren't at home.</strong> (No estamos en casa)</p>
+                <p>❌ <strong>It is not cold.</strong> / <strong>It isn't cold.</strong> (No hace frío)</p>
+            </div>
+
+            <h3>🎥 Video explicativo</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/pXZ8G3lo2PI?si=xcZeXpbxLNIu0P5v" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+
+            <div class="activity-box">
+                <h3>✏️ Ejercicio: Relaciona las columnas</h3>
+                <p>Une cada oración afirmativa con su forma negativa correspondiente. Haz clic en una opción de la columna A y luego en la correcta de la columna B:</p>
+                
+                <div class="matching-exercise">
+                    <div class="match-counter" id="matchCounter">
+                        📊 Parejas relacionadas: <span id="matchCount">0</span> / 6
+                    </div>
+                    
+                    <div class="matching-columns" id="matchingContainer">
+                        <canvas id="linesCanvas"></canvas>
+                        <div class="column-a">
+                            <h4>Columna A (Afirmativo)</h4>
+                            <div class="matching-item" data-id="1" onclick="selectItem(1, 'a')">
+                                <span class="item-number">1.</span>
+                                <span class="item-text">I am happy</span>
+                            </div>
+                            <div class="matching-item" data-id="2" onclick="selectItem(2, 'a')">
+                                <span class="item-number">2.</span>
+                                <span class="item-text">She is a teacher</span>
+                            </div>
+                            <div class="matching-item" data-id="3" onclick="selectItem(3, 'a')">
+                                <span class="item-number">3.</span>
+                                <span class="item-text">They are students</span>
+                            </div>
+                            <div class="matching-item" data-id="4" onclick="selectItem(4, 'a')">
+                                <span class="item-number">4.</span>
+                                <span class="item-text">We are at home</span>
+                            </div>
+                            <div class="matching-item" data-id="5" onclick="selectItem(5, 'a')">
+                                <span class="item-number">5.</span>
+                                <span class="item-text">He is tall</span>
+                            </div>
+                            <div class="matching-item" data-id="6" onclick="selectItem(6, 'a')">
+                                <span class="item-number">6.</span>
+                                <span class="item-text">It is cold</span>
+                            </div>
+                        </div>
+                        
+                        <div class="column-b">
+                            <h4>Columna B (Negativo)</h4>
+                            <div class="matching-item" data-id="5" onclick="selectItem(5, 'b')">
+                                <span class="item-text">He isn't tall</span>
+                            </div>
+                            <div class="matching-item" data-id="1" onclick="selectItem(1, 'b')">
+                                <span class="item-text">I'm not happy</span>
+                            </div>
+                            <div class="matching-item" data-id="4" onclick="selectItem(4, 'b')">
+                                <span class="item-text">We aren't at home</span>
+                            </div>
+                            <div class="matching-item" data-id="6" onclick="selectItem(6, 'b')">
+                                <span class="item-text">It isn't cold</span>
+                            </div>
+                            <div class="matching-item" data-id="2" onclick="selectItem(2, 'b')">
+                                <span class="item-text">She isn't a teacher</span>
+                            </div>
+                            <div class="matching-item" data-id="3" onclick="selectItem(3, 'b')">
+                                <span class="item-text">They aren't students</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="matching-controls">
+                        <button class="check-btn" onclick="checkMatching()">✓ Verificar respuestas</button>
+                        <button class="check-btn" onclick="resetMatching()" style="background: linear-gradient(135deg, #ff9800 0%, #f57c00 100%);">🔄 Reiniciar</button>
+                    </div>
+                    
+                    <div id="matchingResult" class="result-message"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página 2.4: Examen Final -->
+        <div id="examen" class="content">
+            <h2>2.4. Examen Final</h2>
+            
+            <div class="exam-intro">
+                <h3>🎓 ¡Es hora de demostrar lo que has aprendido!</h3>
+                <p>Has completado todas las lecciones sobre el verbo "to be". Ahora es momento de poner a prueba tus conocimientos con un examen completo.</p>
+            </div>
+
+            <div class="exam-info-box">
+                <h3>📋 Contenido del Examen</h3>
+                <p>El examen incluye los siguientes ejercicios:</p>
+                <ul>
+                    <li><strong>Ejercicio 1:</strong> Completar oraciones con la forma afirmativa (am, is, are)</li>
+                    <li><strong>Ejercicio 2:</strong> Transformar oraciones a forma negativa</li>
+                    <li><strong>Ejercicio 3:</strong> Clasificar pronombres según su conjugación</li>
+                    <li><strong>Ejercicio 4:</strong> Corregir errores en oraciones</li>
+                    <li><strong>Ejercicio 5:</strong> Escribir oraciones propias (afirmativas y negativas)</li>
+                </ul>
+            </div>
+
+            <div class="exam-tips">
+                <h3>💡 Consejos para el examen</h3>
+                <ul>
+                    <li>Lee cada instrucción cuidadosamente</li>
+                    <li>Recuerda las formas del verbo: <strong>I am, You are, He/She/It is, We are, They are</strong></li>
+                    <li>Para la forma negativa agrega "not" después del verbo</li>
+                    <li>Puedes usar contracciones (isn't, aren't, I'm not)</li>
+                    <li>Tómate tu tiempo y revisa tus respuestas</li>
+                </ul>
+            </div>
+
+            <div class="download-section">
+                <h3>📥 Descarga el Examen</h3>
+                <p>Haz clic en el botón de abajo para descargar el examen en formato PDF. Imprime el documento, completa los ejercicios y verifica tus respuestas al final.</p>
+                
+                <a href="#" id="downloadLink" class="download-btn" onclick="prepareDownload(); return false;">
+                    <span class="download-icon">⬇️</span>
+                    Descargar Examen Final (PDF)
+                </a>
+                
+                <div class="exam-note">
+                    <p><strong>Nota:</strong> El PDF incluye las respuestas correctas al final del documento. ¡No las mires antes de terminar tus ejercicios!</p>
+                </div>
+                
+                <div id="downloadInstructions" style="display: none;" class="exam-note">
+                    <p><strong>📋 Instrucciones:</strong> El archivo PDF "ejercicios-verb-to-be-1.pdf" está disponible en los archivos adjuntos de esta conversación. Puedes descargarlo directamente desde ahí.</p>
+                </div>
+            </div>
+
+            <div class="success-box">
+                <h3>🌟 ¡Felicitaciones por llegar hasta aquí!</h3>
+                <p>Has completado el curso básico del verbo "to be". Este es el primer paso en tu aprendizaje del inglés. ¡Sigue practicando y mejorando cada día!</p>
+                <p><strong>¡Mucho éxito en tu examen! 📚✨</strong></p>
+            </div>
+        </div>
+
+        <!-- Página 2.3: Forma Interrogativa -->
+        <div id="interrogativa" class="content">
+            <h2>2.3. Forma Interrogativa</h2>
+            
+            <h3>📐 Estructura</h3>
+            <div class="structure">
+                To be + sujeto + complemento + ?
+            </div>
+
+            <p>Para formar preguntas con "to be", simplemente <strong>invertimos el orden</strong> del verbo y el sujeto.</p>
+
+            <h3>🔄 Transformación</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Afirmativa</th>
+                        <th>Interrogativa</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>You <strong>are</strong> happy</td>
+                        <td><strong>Are</strong> you happy?</td>
+                    </tr>
+                    <tr>
+                        <td>He <strong>is</strong> a student</td>
+                        <td><strong>Is</strong> he a student?</td>
+                    </tr>
+                    <tr>
+                        <td>They <strong>are</strong> at home</td>
+                        <td><strong>Are</strong> they at home?</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>💬 Ejemplos de preguntas</h3>
+            <div class="example-box">
+                <p>❓ <strong>Am I late?</strong> (¿Estoy tarde?)</p>
+                <p>❓ <strong>Are you a student?</strong> (¿Eres estudiante?)</p>
+                <p>❓ <strong>Is she your friend?</strong> (¿Es ella tu amiga?)</p>
+                <p>❓ <strong>Is it cold today?</strong> (¿Hace frío hoy?)</p>
+                <p>❓ <strong>Are we ready?</strong> (¿Estamos listos?)</p>
+                <p>❓ <strong>Are they from Mexico?</strong> (¿Son ellos de México?)</p>
+            </div>
+
+            <h3>✅ Respuestas cortas</h3>
+            <p>Las preguntas con "to be" se responden de forma breve:</p>
+            <div class="example-box">
+                <p><strong>Are you a teacher?</strong></p>
+                <p>→ Yes, I am. / No, I'm not.</p>
+                <br>
+                <p><strong>Is he Mexican?</strong></p>
+                <p>→ Yes, he is. / No, he isn't.</p>
+                <br>
+                <p><strong>Are they students?</strong></p>
+                <p>→ Yes, they are. / No, they aren't.</p>
+            </div>
+
+            <h3>🎥 Video explicativo</h3>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/pXZ8G3lo2PI?si=xcZeXpbxLNIu0P5v" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chatbot flotante -->
+    <button class="chatbot-button" onclick="toggleChat()" id="chatButton">
+        🤖
+    </button>
+
+    <div class="chatbot-window" id="chatWindow">
+        <div class="chatbot-header">
+            <h3>💬 Asistente de Inglés</h3>
+            <button class="chatbot-close" onclick="toggleChat()">×</button>
+        </div>
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot">
+                <div class="message-avatar">🤖</div>
+                <div class="message-content">
+                    ¡Hola! Soy tu asistente virtual de inglés. Puedo ayudarte con dudas sobre el verbo "to be", explicarte conceptos, o practicar contigo. ¿En qué puedo ayudarte? 😊
+                </div>
+            </div>
+        </div>
+        <div class="chatbot-input-area">
+            <input 
+                type="text" 
+                class="chatbot-input" 
+                id="chatInput" 
+                placeholder="Escribe tu pregunta..."
+                onkeypress="handleKeyPress(event)"
+            >
+            <button class="chatbot-send" onclick="sendMessage()" id="sendButton">
+                Enviar
+            </button>
+        </div>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            // Ocultar todos los contenidos
+            const contents = document.querySelectorAll('.content');
+            contents.forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Remover clase active de todos los botones
+            const buttons = document.querySelectorAll('.nav-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Mostrar el contenido seleccionado
+            document.getElementById(pageId).classList.add('active');
+
+            // Activar el botón correspondiente
+            event.target.classList.add('active');
+
+            // Scroll suave hacia arriba
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function checkExercises() {
+            const answers = {
+                ex1: 'am',
+                ex2: 'is',
+                ex3: 'are',
+                ex4: 'are',
+                ex5: 'is',
+                ex6: 'are',
+                ex7: 'is',
+                ex8: 'are'
+            };
+
+            let correct = 0;
+            let total = Object.keys(answers).length;
+
+            for (let id in answers) {
+                const input = document.getElementById(id);
+                const userAnswer = input.value.trim().toLowerCase();
+                
+                if (userAnswer === answers[id]) {
+                    input.classList.remove('incorrect');
+                    input.classList.add('correct');
+                    correct++;
+                } else {
+                    input.classList.remove('correct');
+                    input.classList.add('incorrect');
+                }
+            }
+
+            const resultDiv = document.getElementById('exerciseResult');
+            resultDiv.className = 'result-message';
+            
+            if (correct === total) {
+                resultDiv.classList.add('success');
+                resultDiv.innerHTML = `🎉 ¡Excelente! Has respondido correctamente ${correct} de ${total} preguntas. ¡Perfecto!`;
+            } else if (correct >= total / 2) {
+                resultDiv.classList.add('partial');
+                resultDiv.innerHTML = `👍 Bien hecho! Has respondido correctamente ${correct} de ${total} preguntas. Revisa las respuestas incorrectas (en rojo) e intenta nuevamente.`;
+            } else {
+                resultDiv.classList.add('partial');
+                resultDiv.innerHTML = `💪 Sigue practicando! Has respondido correctamente ${correct} de ${total} preguntas. Repasa la tabla de conjugación y vuelve a intentar.`;
+            }
+        }
+
+        function savePresentation() {
+            const phrases = [];
+            let filledCount = 0;
+
+            for (let i = 1; i <= 5; i++) {
+                const phrase = document.getElementById('phrase' + i).value.trim();
+                if (phrase) {
+                    phrases.push(phrase);
+                    filledCount++;
+                }
+            }
+
+            const resultDiv = document.getElementById('presentationResult');
+            resultDiv.className = 'result-message';
+
+            if (filledCount === 5) {
+                resultDiv.classList.add('success');
+                resultDiv.innerHTML = `✅ ¡Excelente trabajo! Has completado tu presentación con 5 frases. Tus respuestas han sido guardadas:<br><br>${phrases.map((p, i) => `${i + 1}. ${p}`).join('<br>')}`;
+            } else if (filledCount > 0) {
+                resultDiv.classList.add('info');
+                resultDiv.innerHTML = `📝 Has escrito ${filledCount} de 5 frases. Completa las ${5 - filledCount} restantes para terminar tu presentación.`;
+            } else {
+                resultDiv.classList.add('info');
+                resultDiv.innerHTML = `✍️ Escribe al menos una frase sobre ti usando "to be". Por ejemplo: "I am a student" o "I am from Mexico".`;
+            }
+        }
+
+        async function downloadExam() {
+            try {
+                // Leer el archivo PDF usando window.fs.readFile
+                const pdfData = await window.fs.readFile('ejercicios-verb-to-be-1.pdf');
+                
+                // Crear un blob con los datos del PDF
+                const blob = new Blob([pdfData], { type: 'application/pdf' });
+                const url = window.URL.createObjectURL(blob);
+                
+                // Crear elemento de descarga
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'Examen-Final-Verbo-To-Be.pdf';
+                document.body.appendChild(a);
+                a.click();
+                
+                // Limpiar
+                window.URL.revokeObjectURL(url);
+                document.body.removeChild(a);
+                
+                // Mostrar mensaje de confirmación
+                alert('📥 ¡Descarga completada! El examen en PDF se ha descargado correctamente. Imprime el documento y completa los ejercicios.');
+            } catch (error) {
+                console.error('Error al descargar el PDF:', error);
+                alert('❌ Hubo un error al descargar el archivo. Por favor, intenta nuevamente.');
+            }
+        }
+
+        function prepareDownload() {
+            // Generar el PDF desde el contenido
+            const pdfContent = `%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+/F2 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+>>
+>>
+>>
+endobj
+4 0 obj
+<<
+/Length 2500
+>>
+stream
+BT
+/F1 18 Tf
+50 750 Td
+(CURSO DE INGLES A1 - EXAMEN FINAL) Tj
+0 -30 Td
+/F2 14 Tf
+(Verbo To Be) Tj
+0 -40 Td
+/F1 12 Tf
+(Ejercicio 1: Completa con am, is, are) Tj
+0 -25 Td
+/F2 11 Tf
+(a\\) I ___ an English student.) Tj
+0 -20 Td
+(b\\) You ___ a good person.) Tj
+0 -20 Td
+(c\\) We ___ singers.) Tj
+0 -20 Td
+(d\\) He ___ a teacher.) Tj
+0 -20 Td
+(e\\) They ___ angry.) Tj
+0 -20 Td
+(f\\) The car ___ black) Tj
+0 -20 Td
+(g\\) Dan ___ happy) Tj
+0 -20 Td
+(h\\) Lissa ___ tall) Tj
+0 -20 Td
+(i\\) The movie ___ funny) Tj
+0 -20 Td
+(j\\) Lissa and Martha ___ nice) Tj
+0 -40 Td
+/F1 12 Tf
+(Ejercicio 2: Forma negativa) Tj
+0 -25 Td
+/F2 11 Tf
+(Reescribe las oraciones anteriores en negativo) Tj
+0 -40 Td
+/F1 12 Tf
+(Ejercicio 3: Pronombres) Tj
+0 -25 Td
+/F2 11 Tf
+(AM: ___________) Tj
+0 -20 Td
+(IS: ___________) Tj
+0 -20 Td
+(ARE: ___________) Tj
+0 -40 Td
+/F1 12 Tf
+(Ejercicio 4: Corrige los errores) Tj
+0 -25 Td
+/F2 11 Tf
+(a\\) I is at school.) Tj
+0 -20 Td
+(b\\) We am happy.) Tj
+0 -20 Td
+(c\\) It are a toy.) Tj
+0 -20 Td
+(d\\) He aren't surprised.) Tj
+ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f
+0000000009 00000 n
+0000000058 00000 n
+0000000115 00000 n
+0000000366 00000 n
+trailer
+<<
+/Size 5
+/Root 1 0 R
+>>
+startxref
+2918
+%%EOF`;
+
+            // Convertir a blob y descargar
+            const blob = new Blob([pdfContent], { type: 'application/pdf' });
+            const url = window.URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Examen-Final-Verbo-To-Be.pdf';
+            document.body.appendChild(a);
+            a.click();
+            
+            window.URL.revokeObjectURL(url);
+            document.body.removeChild(a);
+            
+            alert('📥 ¡Descarga completada! El examen en PDF se ha descargado. Si prefieres el PDF completo con diseño, búscalo en los archivos adjuntos de la conversación como "ejercicios-verb-to-be-1.pdf".');
+        }
+
+        // Funciones del Chatbot
+        function toggleChat() {
+            const chatWindow = document.getElementById('chatWindow');
+            chatWindow.classList.toggle('active');
+            
+            if (chatWindow.classList.contains('active')) {
+                document.getElementById('chatInput').focus();
+            }
+        }
+
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        async function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (!message) return;
+            
+            // Agregar mensaje del usuario
+            addMessage(message, 'user');
+            input.value = '';
+            
+            // Deshabilitar botón mientras se procesa
+            const sendButton = document.getElementById('sendButton');
+            sendButton.disabled = true;
+            
+            // Mostrar indicador de escritura
+            showTypingIndicator();
+            
+            try {
+                // Llamar a la API de Claude
+                const response = await fetch("https://api.anthropic.com/v1/messages", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                    },
+                    body: JSON.stringify({
+                        model: "claude-sonnet-4-20250514",
+                        max_tokens: 1000,
+                        messages: [
+                            {
+                                role: "user",
+                                content: `Eres un asistente virtual especializado en enseñar inglés básico, específicamente el verbo "to be". 
+                                
+Contexto del curso:
+- Nivel A1 (principiantes)
+- Enfocado en el verbo "to be" (am, is, are)
+- Formas: afirmativa, negativa e interrogativa
+- Estudiantes hispanohablantes
+
+Tu tarea es ayudar al estudiante con dudas, explicaciones y práctica del verbo "to be". Sé amable, claro y usa ejemplos sencillos. Si el estudiante hace preguntas fuera del tema del verbo "to be", gentilmente redirige la conversación al tema del curso.
+
+Pregunta del estudiante: ${message}
+
+Responde de manera breve, clara y educativa (máximo 3 párrafos).`
+                            }
+                        ],
+                    })
+                });
+
+                const data = await response.json();
+                
+                // Remover indicador de escritura
+                removeTypingIndicator();
+                
+                // Extraer respuesta del bot
+                const botResponse = data.content
+                    .filter(item => item.type === "text")
+                    .map(item => item.text)
+                    .join("\n");
+                
+                addMessage(botResponse || "Lo siento, hubo un error. ¿Puedes intentar de nuevo?", 'bot');
+                
+            } catch (error) {
+                console.error('Error en el chat:', error);
+                removeTypingIndicator();
+                addMessage("Lo siento, no puedo responder en este momento. Por favor, intenta más tarde.", 'bot');
+            }
+            
+            sendButton.disabled = false;
+        }
+
+        function addMessage(text, sender) {
+            const messagesDiv = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${sender}`;
+            
+            const avatar = document.createElement('div');
+            avatar.className = 'message-avatar';
+            avatar.textContent = sender === 'bot' ? '🤖' : '👤';
+            
+            const content = document.createElement('div');
+            content.className = 'message-content';
+            content.textContent = text;
+            
+            messageDiv.appendChild(avatar);
+            messageDiv.appendChild(content);
+            messagesDiv.appendChild(messageDiv);
+            
+            // Scroll al final
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        function showTypingIndicator() {
+            const messagesDiv = document.getElementById('chatMessages');
+            const typingDiv = document.createElement('div');
+            typingDiv.className = 'message bot';
+            typingDiv.id = 'typingIndicator';
+            
+            const avatar = document.createElement('div');
+            avatar.className = 'message-avatar';
+            avatar.textContent = '🤖';
+            
+            const content = document.createElement('div');
+            content.className = 'message-content';
+            
+            const indicator = document.createElement('div');
+            indicator.className = 'typing-indicator';
+            indicator.innerHTML = '<div class="typing-dot"></div><div class="typing-dot"></div><div class="typing-dot"></div>';
+            
+            content.appendChild(indicator);
+            typingDiv.appendChild(avatar);
+            typingDiv.appendChild(content);
+            messagesDiv.appendChild(typingDiv);
+            
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+
+        function removeTypingIndicator() {
+            const indicator = document.getElementById('typingIndicator');
+            if (indicator) {
+                indicator.remove();
+            }
+        }
+
+        // Variables para el ejercicio de relacionar columnas
+        let selectedA = null;
+        let selectedB = null;
+        let matches = {};
+        let correctMatches = {
+            '1': '1',
+            '2': '2',
+            '3': '3',
+            '4': '4',
+            '5': '5',
+            '6': '6'
+        };
+        let canvas = null;
+        let ctx = null;
+
+        // Inicializar canvas cuando se carga la página
+        function initCanvas() {
+            canvas = document.getElementById('linesCanvas');
+            if (!canvas) return;
+            
+            const container = document.getElementById('matchingContainer');
+            canvas.width = container.offsetWidth;
+            canvas.height = container.offsetHeight;
+            ctx = canvas.getContext('2d');
+        }
+
+        // Llamar a initCanvas cuando se muestre la sección de forma negativa
+        document.addEventListener('DOMContentLoaded', () => {
+            setTimeout(initCanvas, 100);
+        });
+
+        function selectItem(id, column) {
+            // Buscar el item clickeado
+            const clickedItem = document.querySelector(`.column-${column} .matching-item[data-id="${id}"]`);
+            
+            // Si el item ya está emparejado, no hacer nada
+            if (clickedItem.classList.contains('matched')) {
+                return;
+            }
+
+            if (column === 'a') {
+                // Si ya había uno seleccionado en A, deseleccionarlo
+                if (selectedA !== null) {
+                    const prevItem = document.querySelector(`.column-a .matching-item[data-id="${selectedA}"]`);
+                    if (prevItem) prevItem.classList.remove('selected');
+                    removeTemporaryLine();
+                }
+                
+                // Si es el mismo item, deseleccionar
+                if (selectedA === id) {
+                    selectedA = null;
+                    clickedItem.classList.remove('selected');
+                    removeTemporaryLine();
+                    return;
+                }
+                
+                // Seleccionar el nuevo
+                selectedA = id;
+                clickedItem.classList.add('selected');
+                
+                // Si ya hay uno seleccionado en B, mostrar línea temporal
+                if (selectedB !== null) {
+                    drawTemporaryLine(selectedA, selectedB);
+                    // Hacer el match después de un breve delay para que se vea la línea
+                    setTimeout(() => makeMatch(), 300);
+                }
+            } else {
+                // Si ya había uno seleccionado en B, deseleccionarlo
+                if (selectedB !== null) {
+                    const prevItem = document.querySelector(`.column-b .matching-item[data-id="${selectedB}"]`);
+                    if (prevItem) prevItem.classList.remove('selected');
+                    removeTemporaryLine();
+                }
+                
+                // Si es el mismo item, deseleccionar
+                if (selectedB === id) {
+                    selectedB = null;
+                    clickedItem.classList.remove('selected');
+                    removeTemporaryLine();
+                    return;
+                }
+                
+                // Seleccionar el nuevo
+                selectedB = id;
+                clickedItem.classList.add('selected');
+                
+                // Si ya hay uno seleccionado en A, mostrar línea temporal
+                if (selectedA !== null) {
+                    drawTemporaryLine(selectedA, selectedB);
+                    // Hacer el match después de un breve delay para que se vea la línea
+                    setTimeout(() => makeMatch(), 300);
+                }
+            }
+        }
+
+        function drawTemporaryLine(idA, idB) {
+            removeTemporaryLine();
+            
+            const itemA = document.querySelector(`.column-a .matching-item[data-id="${idA}"]`);
+            const itemB = document.querySelector(`.column-b .matching-item[data-id="${idB}"]`);
+            
+            if (!itemA || !itemB) return;
+            
+            drawLineCanvas(itemA, itemB, '#FF6B6B', true);
+        }
+
+        function removeTemporaryLine() {
+            if (!ctx || !canvas) return;
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            // Redibujar líneas permanentes
+            redrawAllLines();
+        }
+
+        function drawLineCanvas(itemA, itemB, color = '#4caf50', isTemp = false) {
+            if (!ctx || !canvas) {
+                initCanvas();
+                if (!ctx) return;
+            }
+
+            const container = document.getElementById('matchingContainer');
+            const rectA = itemA.getBoundingClientRect();
+            const rectB = itemB.getBoundingClientRect();
+            const containerRect = container.getBoundingClientRect();
+            
+            // Calcular posiciones relativas al contenedor
+            const x1 = rectA.right - containerRect.left;
+            const y1 = rectA.top - containerRect.top + rectA.height / 2;
+            const x2 = rectB.left - containerRect.left;
+            const y2 = rectB.top - containerRect.top + rectB.height / 2;
+            
+            // Dibujar línea curva
+            ctx.strokeStyle = color;
+            ctx.lineWidth = 8;
+            ctx.lineCap = 'round';
+            ctx.shadowBlur = 15;
+            ctx.shadowColor = color;
+            
+            if (isTemp) {
+                ctx.setLineDash([15, 10]);
+            } else {
+                ctx.setLineDash([]);
+            }
+            
+            ctx.beginPath();
+            ctx.moveTo(x1, y1);
+            
+            // Curva más pronunciada
+            const midX = (x1 + x2) / 2;
+            const midY = (y1 + y2) / 2 - 40;
+            ctx.quadraticCurveTo(midX, midY, x2, y2);
+            ctx.stroke();
+            
+            // Dibujar círculos en los extremos
+            ctx.fillStyle = color;
+            ctx.shadowBlur = 10;
+            ctx.beginPath();
+            ctx.arc(x1, y1, 10, 0, Math.PI * 2);
+            ctx.fill();
+            
+            ctx.beginPath();
+            ctx.arc(x2, y2, 10, 0, Math.PI * 2);
+            ctx.fill();
+            
+            // Resetear sombra y línea
+            ctx.shadowBlur = 0;
+            ctx.setLineDash([]);
+        }
+
+        function redrawAllLines() {
+            if (!ctx || !canvas) return;
+            
+            for (let key in matches) {
+                const itemA = document.querySelector(`.column-a .matching-item[data-id="${key}"]`);
+                const itemB = document.querySelector(`.column-b .matching-item[data-id="${matches[key]}"]`);
+                
+                if (itemA && itemB) {
+                    drawLineCanvas(itemA, itemB, '#4caf50', false);
+                }
+            }
+        }
+
+        function drawLine(itemA, itemB, className = '') {
+            // Usar canvas en lugar de SVG
+            drawLineCanvas(itemA, itemB, '#4caf50', false);
+        }
+
+        function makeMatch() {
+            // Guardar el match
+            matches[selectedA] = selectedB;
+            
+            // Limpiar canvas y redibujar
+            if (ctx && canvas) {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+            
+            // Marcar los items como emparejados
+            const itemA = document.querySelector(`.column-a .matching-item[data-id="${selectedA}"]`);
+            const itemB = document.querySelector(`.column-b .matching-item[data-id="${selectedB}"]`);
+            
+            if (itemA && itemB) {
+                itemA.classList.remove('selected');
+                itemB.classList.remove('selected');
+                itemA.classList.add('matched');
+                itemB.classList.add('matched');
+                
+                // Redibujar todas las líneas
+                redrawAllLines();
+                
+                // Actualizar contador
+                updateMatchCounter();
+            }
+            
+            // Resetear selección
+            selectedA = null;
+            selectedB = null;
+        }
+
+        function updateMatchCounter() {
+            const matchCount = Object.keys(matches).length;
+            const counterElement = document.getElementById('matchCount');
+            if (counterElement) {
+                counterElement.textContent = matchCount;
+                
+                // Animar el contador
+                counterElement.style.transform = 'scale(1.3)';
+                counterElement.style.color = '#4caf50';
+                setTimeout(() => {
+                    counterElement.style.transform = 'scale(1)';
+                    counterElement.style.color = '#667eea';
+                }, 300);
+            }
+        }
+
+        function checkMatching() {
+            const totalPairs = Object.keys(correctMatches).length;
+            const matchedPairs = Object.keys(matches).length;
+            
+            if (matchedPairs === 0) {
+                const resultDiv = document.getElementById('matchingResult');
+                resultDiv.className = 'result-message info';
+                resultDiv.innerHTML = `💪 Debes relacionar al menos una pareja. Haz clic en una oración de la columna A y luego en su pareja de la columna B.`;
+                return;
+            }
+            
+            // Limpiar canvas
+            if (ctx && canvas) {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+            
+            let correct = 0;
+            const incorrectKeys = [];
+            
+            // Verificar cada match
+            for (let key in matches) {
+                const itemA = document.querySelector(`.column-a .matching-item[data-id="${key}"]`);
+                const itemB = document.querySelector(`.column-b .matching-item[data-id="${matches[key]}"]`);
+                
+                if (correctMatches[key] === matches[key]) {
+                    correct++;
+                    // Mantener como correcto
+                    if (itemA) itemA.style.borderColor = '#4caf50';
+                    if (itemB) itemB.style.borderColor = '#4caf50';
+                    // Dibujar línea verde
+                    if (itemA && itemB) {
+                        drawLineCanvas(itemA, itemB, '#4caf50', false);
+                    }
+                } else {
+                    // Marcar como incorrecto
+                    if (itemA) {
+                        itemA.classList.add('wrong');
+                        itemA.classList.remove('matched');
+                    }
+                    if (itemB) {
+                        itemB.classList.add('wrong');
+                        itemB.classList.remove('matched');
+                    }
+                    // Dibujar línea roja
+                    if (itemA && itemB) {
+                        drawLineCanvas(itemA, itemB, '#f44336', false);
+                    }
+                    
+                    incorrectKeys.push(key);
+                }
+            }
+            
+            // Quitar las marcas después de un momento
+            setTimeout(() => {
+                incorrectKeys.forEach(key => {
+                    const itemA = document.querySelector(`.column-a .matching-item[data-id="${key}"]`);
+                    const itemB = document.querySelector(`.column-b .matching-item[data-id="${matches[key]}"]`);
+                    if (itemA) itemA.classList.remove('wrong');
+                    if (itemB) itemB.classList.remove('wrong');
+                    delete matches[key];
+                });
+                
+                // Redibujar solo líneas correctas
+                if (ctx && canvas) {
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                    redrawAllLines();
+                }
+                updateMatchCounter();
+            }, 1500);
+            
+            // Mostrar resultado
+            const resultDiv = document.getElementById('matchingResult');
+            resultDiv.className = 'result-message';
+            
+            if (correct === totalPairs) {
+                resultDiv.classList.add('success');
+                resultDiv.innerHTML = `🎉 ¡Perfecto! Has relacionado correctamente todas las columnas (${correct}/${totalPairs}). ¡Excelente trabajo!`;
+            } else if (correct > 0) {
+                resultDiv.classList.add('partial');
+                resultDiv.innerHTML = `👍 Muy bien! Has acertado ${correct} de ${totalPairs} relaciones correctas. ${totalPairs - correct > 0 ? 'Sigue intentando con las que faltan.' : ''}`;
+            } else {
+                resultDiv.classList.add('partial');
+                resultDiv.innerHTML = `💪 Ninguna relación es correcta. Revisa las formas negativas e intenta nuevamente.`;
+            }
+        }
+
+        function resetMatching() {
+            // Limpiar todas las selecciones y matches
+            matches = {};
+            selectedA = null;
+            selectedB = null;
+            
+            // Limpiar canvas
+            if (ctx && canvas) {
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+            }
+            
+            // Remover todas las clases y estilos
+            document.querySelectorAll('.matching-item').forEach(item => {
+                item.classList.remove('selected', 'matched', 'wrong');
+                item.style.borderColor = '';
+            });
+            
+            // Resetear contador
+            updateMatchCounter();
+            
+            // Limpiar resultado
+            const resultDiv = document.getElementById('matchingResult');
+            resultDiv.className = 'result-message';
+            resultDiv.style.display = 'none';
+        }
+    </script>
+
+<!-- INTEGRATED: script mejorado para el ejercicio de relacionar columnas -->
+<script>
+(function(){
+    // State
+    let selectedA = null;
+    let selectedB = null;
+    let matches = {};
+    const totalPairs = 6;
+
+    // Elements
+    const container = document.getElementById('matchingContainer');
+    const canvas = document.getElementById('linesCanvas');
+    let ctx = null;
+
+    function init() {
+        if (!container || !canvas) return;
+        ctx = canvas.getContext('2d');
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        // ensure counter initialized
+        updateMatchCounter();
+    }
+
+    function resizeCanvas() {
+        if (!canvas || !container) return;
+        canvas.width = container.clientWidth;
+        canvas.height = Math.max(container.clientHeight, 350);
+        drawLines();
+    }
+
+    // Selection helpers
+    function clearSelected(column) {
+        const sel = container.querySelectorAll('.column-' + column + ' .matching-item.selected');
+        sel.forEach(e => e.classList.remove('selected'));
+    }
+
+    window.selectItem = function(id, column) {
+        const item = container.querySelector(`.column-${column} .matching-item[data-id="${id}"]`);
+        if (!item || item.classList.contains('matched')) return;
+
+        // toggle selection
+        if (item.classList.contains('selected')) {
+            item.classList.remove('selected');
+            if (column === 'a') selectedA = null; else selectedB = null;
+            removeTemporaryLine();
+            return;
+        }
+
+        // clear previous in the column
+        clearSelected(column);
+        item.classList.add('selected');
+        if (column === 'a') selectedA = id; else selectedB = id;
+
+        // if both selected, attempt match (show temporary line then commit)
+        if (selectedA && selectedB) {
+            drawTemporaryLine(selectedA, selectedB);
+            setTimeout(() => {
+                attemptMatch(selectedA, selectedB);
+            }, 220);
+        }
+    }
+
+    function attemptMatch(a,b) {
+        // If already matched one of them, ignore
+        const itemA = container.querySelector(`.column-a .matching-item[data-id="${a}"]`);
+        const itemB = container.querySelector(`.column-b .matching-item[data-id="${b}"]`);
+        if (!itemA || !itemB) return;
+
+        if (a === b) {
+            // correct match
+            matches[a] = b;
+            itemA.classList.add('matched');
+            itemB.classList.add('matched');
+            itemA.classList.remove('selected');
+            itemB.classList.remove('selected');
+            updateMatchCounter();
+            drawLines();
+            // small success pulse
+            itemA.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.04)' }, { transform: 'scale(1)' }], { duration: 250 });
+        } else {
+            // wrong: flash both and shake container
+            itemA.classList.add('wrong');
+            itemB.classList.add('wrong');
+            container.classList.add('shake');
+            setTimeout(()=>{
+                itemA.classList.remove('wrong');
+                itemB.classList.remove('wrong');
+                container.classList.remove('shake');
+                removeTemporaryLine();
+            }, 700);
+        }
+
+        // reset selections
+        selectedA = null; selectedB = null;
+        clearSelected('a'); clearSelected('b');
+    }
+
+    function updateMatchCounter() {
+        const count = Object.keys(matches).length;
+        const el = document.getElementById('matchCount');
+        if (el) el.textContent = count;
+    }
+
+    function drawTemporaryLine(a,b) {
+        removeTemporaryLine();
+        const A = container.querySelector(`.column-a .matching-item[data-id="${a}"]`);
+        const B = container.querySelector(`.column-b .matching-item[data-id="${b}"]`);
+        if (!A || !B) return;
+        drawLineCanvas(A,B,'#FF8A80', true);
+    }
+
+    function removeTemporaryLine() {
+        if (!ctx) return;
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        drawLines();
+    }
+
+    function drawLines() {
+        if (!ctx) return;
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        for (const key in matches) {
+            const A = container.querySelector(`.column-a .matching-item[data-id="${key}"]`);
+            const B = container.querySelector(`.column-b .matching-item[data-id="${matches[key]}"]`);
+            if (A && B) drawLineCanvas(A,B,'#6a5acd', false);
+        }
+    }
+
+    function drawLineCanvas(itemA, itemB, color='#6a5acd', dashed=false) {
+        if (!ctx) return;
+        const rectA = itemA.getBoundingClientRect();
+        const rectB = itemB.getBoundingClientRect();
+        const cont = container.getBoundingClientRect();
+
+        const startX = rectA.right - cont.left;
+        const startY = rectA.top + rectA.height/2 - cont.top;
+        const endX = rectB.left - cont.left;
+        const endY = rectB.top + rectB.height/2 - cont.top;
+
+        ctx.beginPath();
+        ctx.lineWidth = 4;
+        ctx.lineCap = 'round';
+        ctx.strokeStyle = color;
+        ctx.shadowColor = color;
+        ctx.shadowBlur = 8;
+        if (dashed) ctx.setLineDash([10,8]); else ctx.setLineDash([]);
+
+        const cp1x = startX + Math.min(140, (endX - startX)/2);
+        const cp1y = startY;
+        const cp2x = endX - Math.min(140, (endX - startX)/2);
+        const cp2y = endY;
+        ctx.moveTo(startX, startY);
+        ctx.bezierCurveTo(cp1x, cp1y, cp2x, cp2y, endX, endY);
+        ctx.stroke();
+
+        // endpoints
+        ctx.fillStyle = color;
+        ctx.shadowBlur = 5;
+        ctx.beginPath();
+        ctx.arc(startX, startY, 6, 0, Math.PI*2); ctx.fill();
+        ctx.beginPath();
+        ctx.arc(endX, endY, 6, 0, Math.PI*2); ctx.fill();
+        ctx.shadowBlur = 0;
+        ctx.setLineDash([]);
+    }
+
+    // Public check & reset override (for buttons)
+    window.checkMatching = function() {
+        const total = totalPairs;
+        const matched = Object.keys(matches).length;
+        const resultDiv = document.getElementById('matchingResult');
+        if (!resultDiv) return;
+        resultDiv.className = 'result-message';
+        if (matched === total) {
+            resultDiv.classList.add('success');
+            resultDiv.innerHTML = `🎉 ¡Perfecto! Has relacionado correctamente todas las columnas (${matched}/${total}).`;
+        } else if (matched > 0) {
+            resultDiv.classList.add('partial');
+            resultDiv.innerHTML = `👍 Has relacionado ${matched} de ${total} parejas. Continúa hasta completarlas.`;
+        } else {
+            resultDiv.classList.add('info');
+            resultDiv.innerHTML = `💪 Aún no has relacionado ninguna pareja. ¡Haz clic en una frase de la columna A y luego en su pareja de la columna B!`;
+        }
+    };
+
+    window.resetMatching = function() {
+        matches = {};
+        selectedA = null; selectedB = null;
+        // remove classes
+        container.querySelectorAll('.matching-item').forEach(it => {
+            it.classList.remove('selected','matched','wrong');
+            it.style.borderColor = '';
+        });
+        const resultDiv = document.getElementById('matchingResult');
+        if (resultDiv) { resultDiv.className='result-message'; resultDiv.style.display='none'; resultDiv.innerHTML=''; }
+        if (ctx) ctx.clearRect(0,0,canvas.width,canvas.height);
+        updateMatchCounter();
+    };
+
+    // init on DOM ready
+    document.addEventListener('DOMContentLoaded', init);
+})();
+</script>
+<!-- FIN INTEGRATED JS -->
+
+</body>
+</html>
